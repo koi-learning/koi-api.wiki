@@ -3,4 +3,4 @@ This wiki will address the setup and usage of [koi-api](https://github.com/koi-l
 
 ## Quicklinks
 * [Setup](Setup.md)
-* [User Management](Users.md)
+* [User Management](Users)
